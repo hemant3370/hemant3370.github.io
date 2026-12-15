@@ -41,7 +41,7 @@ Built on Apple’s Push to Talk framework with private friend channels, group co
 
 `iPhone + iPad` · `iOS 17+` · `Utilities`
 
-[Website](https://hemant3370.github.io/Walkie-n-Talkie/) · [Download on the App Store](https://apps.apple.com/us/app/walkie-n-talkie/id6823858723)
+[Website](https://hemant3370.github.io/Walkie-n-Talkie/) · [iPhone & iPad App Store](https://apps.apple.com/in/app/walkie-n-talkie/id6823858723) · [Mac App Store](https://apps.apple.com/in/app/walkie-n-talkie/id6823858723?platform=mac)
 
 <br clear="left">
 
@@ -70,10 +70,33 @@ Fresh daily puzzles, quick sessions, instant feedback, and useful hints across R
 
 <p align="center">
   <a href="https://hemant3370.github.io/word-games-arena/">
-    <img src="https://hemant3370.github.io/word-games-arena/images/screenshots/android-overview.png" alt="Word Games Arena game library" width="280">
+    <img src="https://hemant3370.github.io/word-games-arena/images/screenshots/android-guess-word.png" alt="Guess The Word gameplay in Word Games Arena" width="280">
   </a>
   <a href="https://hemant3370.github.io/word-games-arena/">
-    <img src="https://hemant3370.github.io/word-games-arena/images/screenshots/android-rebus.png" alt="Rebus puzzle in Word Games Arena" width="280">
+    <img src="https://hemant3370.github.io/word-games-arena/images/screenshots/android-clue-craft.png" alt="Clue Craft gameplay in Word Games Arena" width="280">
+  </a>
+</p>
+
+### Puzzle Games Arena
+
+<img src="https://hemant3370.github.io/pga/img/icon.png" alt="Puzzle Games Arena icon" width="96" align="left">
+
+**Nine quiet puzzles. One sharp mind.**
+
+Logic, maths, memory, sliding tiles, blocks, and an old strategy board in one calm app. Every round brings a fresh board, with Practice modes and three difficulty levels.
+
+`iOS + Android` · `9 games` · `No account required`
+
+[Website](https://hemant3370.github.io/pga/) · [App Store](https://apps.apple.com/us/app/puzzle-games-arena/id6835577639) · [Google Play](https://play.google.com/store/apps/details?id=com.hemant3370.puzzlegames)
+
+<br clear="left">
+
+<p align="center">
+  <a href="https://hemant3370.github.io/pga/">
+    <img src="assets/puzzle-games-arena/overview.webp" alt="Puzzle Games Arena library of nine games" width="280">
+  </a>
+  <a href="https://hemant3370.github.io/pga/">
+    <img src="assets/puzzle-games-arena/tigers-vs-goats.webp" alt="Tigers vs Goats gameplay in Puzzle Games Arena" width="280">
   </a>
 </p>
 

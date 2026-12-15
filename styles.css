@@ -163,6 +163,7 @@ p { text-wrap: pretty; }
 .app-gallery { position: relative; min-width: 0; padding: 55px 45px 0; display: flex; align-items: flex-end; justify-content: center; gap: 20px; overflow: hidden; }
 .walkie-gallery { background: #8177d8; }
 .games-gallery { background: #f2a23b; }
+.puzzle-gallery { background: linear-gradient(145deg, #7458e8 0%, #2fb8ab 100%); }
 .app-gallery::before { content: ""; position: absolute; top: -130px; right: -120px; width: 380px; aspect-ratio: 1; border: 50px solid rgba(255,255,255,.11); border-radius: 50%; }
 .app-gallery a { position: relative; z-index: 1; width: 43%; max-width: 280px; transition: transform 400ms var(--ease); }
 .app-gallery a:first-of-type { transform: translateY(38px) rotate(-3deg); }
@@ -175,12 +176,18 @@ p { text-wrap: pretty; }
 .games-gallery a:nth-of-type(2) { transform: translateY(82px) rotate(-3deg); }
 .games-gallery:hover a:first-of-type { transform: translateY(20px) rotate(1deg); }
 .games-gallery:hover a:nth-of-type(2) { transform: translateY(62px) rotate(-1deg); }
+.puzzle-gallery a { max-width: 255px; }
+.puzzle-gallery a:first-of-type { transform: translateY(42px) rotate(-3deg); }
+.puzzle-gallery a:nth-of-type(2) { transform: translateY(92px) rotate(3deg); }
+.puzzle-gallery:hover a:first-of-type { transform: translateY(26px) rotate(-1deg); }
+.puzzle-gallery:hover a:nth-of-type(2) { transform: translateY(68px) rotate(1deg); }
 .gallery-note { position: absolute; z-index: 3; top: 42px; left: 38px; padding: 15px 18px; color: var(--ink); background: var(--lime); border: 1px solid var(--ink); box-shadow: 8px 8px 0 rgba(17,23,21,.2); font: 750 9px/1.25 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .05em; text-transform: uppercase; transform: rotate(-5deg); }
 .gallery-note b { margin-left: 12px; }
 .app-showcase-games { grid-template-columns: 1.22fr .78fr; }
 .app-showcase-games .app-story { grid-column: 2; grid-row: 1; }
 .app-showcase-games .app-gallery { grid-column: 1; grid-row: 1; }
 .app-showcase-games .app-title-row > div > span { color: var(--yellow); }
+.app-showcase-puzzles .app-title-row > div > span { color: var(--blue); }
 .store-shelf { min-height: 86px; padding: 20px 24px; display: grid; grid-template-columns: .55fr 1fr 1fr; align-items: center; gap: 20px; border-block: 1px solid var(--line-dark); }
 .store-shelf > span { color: rgba(255,255,255,.4); font: 700 8px/1 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .1em; text-transform: uppercase; }
 .store-shelf a { display: flex; justify-content: space-between; gap: 15px; font-size: 12px; font-weight: 650; }
